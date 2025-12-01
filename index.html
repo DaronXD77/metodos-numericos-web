@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Métodos Numéricos</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- LIBRERÍAS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.min.js"></script>
+    <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Métodos Numéricos</h1>
+    <p>Cálculo de raíces: Bisección, Newton y Secante</p>
+</header>
+
+<main>
+
+<section class="card">
+    <h2>Ingresar Función</h2>
+
+    <label>f(x):</label>
+    <input id="funcion" placeholder="ej: x^3 - exp(0.8*x) - 20">
+
+    <div class="grid-2">
+        <div>
+            <label>Tolerancia:</label>
+            <input id="tol" type="number" value="0.000001" step="0.000001">
+        </div>
+
+        <div>
+            <label>Iteraciones máximas:</label>
+            <input id="maxIter" type="number" value="50">
+        </div>
+    </div>
+</section>
+
+<section class="card">
+    <h2>Parámetros según Método</h2>
+
+    <!-- BISECCIÓN -->
+    <div id="params-biseccion">
+        <h3>Bisección</h3>
+        <label>a:</label>
+        <input id="bisA">
+        <label>b:</label>
+        <input id="bisB">
+        <button id="btnBiseccion">Ejecutar Bisección</button>
+    </div>
+
+    <!-- NEWTON -->
+    <div id="params-newton">
+        <h3>Newton</h3>
+        <label>x0:</label>
+        <input id="newX0">
+        <button id="btnNewton">Ejecutar Newton</button>
+    </div>
+
+    <!-- SECANTE -->
+    <div id="params-secante">
+        <h3>Secante</h3>
+        <label>x0:</label>
+        <input id="secX0">
+        <label>x1:</label>
+        <input id="secX1">
+        <button id="btnSecante">Ejecutar Secante</button>
+    </div>
+
+</section>
+
+<section class="card">
+    <h2>Gráfico de la Función</h2>
+    <div id="plot-func"></div>
+</section>
+
+<section class="card">
+    <h2>Gráfico de Aproximación</h2>
+    <div id="plot-aprox"></div>
+</section>
+
+<section class="card">
+    <h2>Tabla de Iteraciones</h2>
+    <div id="resultado"></div>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
